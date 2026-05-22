@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Study</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top-bar">
+
+    <div class="page-heading">
+
+      <h1>Study Planner</h1>
+
+      <p>Organize your study goals</p>
+
+    </div>
+
+    <div class="top-icons">
+
+      <button id="themeBtn">
+
+        <i class="fa-solid fa-moon"></i>
+
+      </button>
+
+      <i class="fa-solid fa-bell"></i>
+
+    </div>
+
+  </div>
+
+  <div class="progress-card">
+
+    <div>
+
+      <h3>Your Progress</h3>
+
+      <h1 id="progressPercent">0%</h1>
+
+      <p>Study Completion</p>
+
+    </div>
+
+    <div class="circle">
+
+      <svg width="140" height="140">
+
+        <circle cx="70" cy="70" r="55"></circle>
+
+        <circle cx="70" cy="70" r="55"
+        id="progressCircle"></circle>
+
+      </svg>
+
+    </div>
+
+  </div>
+
+  <div class="task-card">
+
+    <div class="task-header">
+
+      <h2>Study Tasks</h2>
+
+      <button id="addBtn">
+
+        <i class="fa-solid fa-plus"></i>
+
+      </button>
+
+    </div>
+
+    <input type="text"
+    id="taskInput"
+    placeholder="Enter study task">
+
+    <input type="date" id="dueDate">
+
+    <select id="priority">
+
+      <option value="Low">Low Priority</option>
+
+      <option value="Medium">Medium Priority</option>
+
+      <option value="High">High Priority</option>
+
+    </select>
+
+    <input type="text"
+    id="searchInput"
+    placeholder="Search task">
+
+    <select id="filterTasks">
+
+      <option value="all">All Tasks</option>
+
+      <option value="completed">Completed</option>
+
+      <option value="pending">Pending</option>
+
+    </select>
+
+    <div class="stats">
+
+      <div>
+
+        <p>Total</p>
+
+        <h2 id="totalTasks">0</h2>
+
+      </div>
+
+      <div>
+
+        <p>Done</p>
+
+        <h2 id="completedTasks">0</h2>
+
+      </div>
+
+      <div>
+
+        <p>Pending</p>
+
+        <h2 id="pendingTasks">0</h2>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <div class="bottom-nav">
+
+    <a href="index.html">
+      <i class="fa-solid fa-house"></i>
+    </a>
+
+    <a href="health.html">
+      <i class="fa-solid fa-heart"></i>
+    </a>
+
+    <a href="work.html">
+      <i class="fa-solid fa-briefcase"></i>
+    </a>
+
+    <a href="study.html" class="active">
+      <i class="fa-solid fa-graduation-cap"></i>
+    </a>
+
+    <a href="progress.html">
+      <i class="fa-solid fa-chart-column"></i>
+    </a>
+
+  </div>
+
+</div>
+
+<script src="study.js"></script>
+
+</body>
+</html>
